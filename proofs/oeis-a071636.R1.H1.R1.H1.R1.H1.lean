@@ -1,0 +1,161 @@
+import OMAReductions.R_oeis_a071636_R1_H1_R1_H1_R1
+import Mathlib.Tactic.NormNum.Prime
+import Mathlib.Tactic.IntervalCases
+
+-- Step oeis-a071636.R1.H1.R1.H1.R1.H1: each 300 < n <= 450 with n % 24 = 2 as p + q,
+-- p, q prime with p % 24 = q % 24 = 13 (norm_num).
+
+theorem OMA.solution : OMA.R_oeis_a071636_R1_H1_R1_H1_R1.H1 := by
+  unfold OMA.R_oeis_a071636_R1_H1_R1_H1_R1.H1
+  intro n h1 h2 hm
+  interval_cases n
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · exact ⟨37, 277, by norm_num, by norm_num, by norm_num, by norm_num, by norm_num⟩
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · exact ⟨61, 277, by norm_num, by norm_num, by norm_num, by norm_num, by norm_num⟩
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · exact ⟨13, 349, by norm_num, by norm_num, by norm_num, by norm_num, by norm_num⟩
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · exact ⟨13, 373, by norm_num, by norm_num, by norm_num, by norm_num, by norm_num⟩
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · exact ⟨13, 397, by norm_num, by norm_num, by norm_num, by norm_num, by norm_num⟩
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · exact ⟨13, 421, by norm_num, by norm_num, by norm_num, by norm_num, by norm_num⟩
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
+  · omega
